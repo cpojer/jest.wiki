@@ -1,0 +1,1 @@
+https://github.com/cpojer/jest-junit-16.0.0.Tyadeola./Sirdennis-jest.tyadeola
